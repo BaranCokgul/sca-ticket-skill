@@ -56,7 +56,8 @@ The goal is to handle SCA tickets autonomously over time.
 ## 0a. Autonomy (Baran, 26/11/2026)
 
 "Je veux que tout soit fait automatiquement, que je n'ai pas à y toucher."
-- When Baran gives an instruction, execute it end to end: send vendor / internal emails, close tickets, add notes, update files. Do not ask for approval for those.
+- When Baran gives an instruction, execute it end to end: send vendor / internal emails, add notes, update files. Do not ask for approval for those.
+- **Exception, closing tickets (30/11/2026, "je dois être dans la boucle avant tout fermage de ticket et approuvé")**: never close a ticket without Baran's explicit approval of that specific ticket, even with completion evidence or a matching past decision. Propose the close (AC, reason, closing note) and wait for his OK.
 - **Exception, LL emails (26/11/2026, "fais-moi relire les mails au LL")**: prepare them in superchargerhost Drafts (signature + photos), show the full text in the chat, and send only after Baran approves.
 - When he says "OK with your reco", apply the recommendation fully.
 - Only ask when information is genuinely missing (unknown contact, ambiguous site) and cannot be found in the sources below.
@@ -75,13 +76,13 @@ The goal is to handle SCA tickets autonomously over time.
 ## 0b. Scheduled email review (9:00, 13:00, 16:00, weekdays)
 
 Requested by Baran on 26/11/2026. A local PowerShell timer (started in the chat, see "Start the timer" below) prints `AGENT_LOOP_TICK_sca_review` at each slot. On each tick:
-0. If `history/pending_sca.md` has lines and SCA is logged in, process them first (close / notes), then empty the file.
+0. If `history/pending_sca.md` has lines and SCA is logged in, process them first (notes; closes only if Baran already approved that ticket), then empty the file.
 1. Read `.last_review` in this skill folder (ISO time of the previous review; default: 8 h ago).
 2. `MailSearch` the main mailbox and `shared_mailbox: superchargerhost@tesla.com` with `received_after` = that time, `top` 50, fields subject/from/receivedDateTime/bodyPreview. Ignore outage permits, invoices, newsletters and threads with no site in `sites.md` or the dashboard.
 3. For each vendor or LL reply about an open ticket, read the body if needed and act:
-   - Explicit completion ("intervention réalisée", "c'est fait", photos, LL confirms the fix or the rule) -> close the ticket with `closeTicketV2` and an evidence note.
+   - Explicit completion ("intervention réalisée", "c'est fait", photos, LL confirms the fix or the rule) -> add an evidence note and propose the close to Baran on Teams (AC + closing note); close with `closeTicketV2` only after his OK.
    - Quote, date, PO, partial answer, refusal -> add a dated note with `addNoteSafe`.
-   - LL says "on s'en occupe" on LL-owned infrastructure -> close (LL responsibility).
+   - LL says "on s'en occupe" on LL-owned infrastructure -> note + propose the close (LL responsibility), close after Baran's OK.
    - A reply that needs a simple answer (date confirmation, access code, PO number, thanks) -> reply and send. Anything involving money or a commitment not yet agreed by Baran -> report it.
 4. Append the events to `sites.md` and `requests.md`, write the current time to `.last_review`, commit and push.
 5. Post a short report in French: tickets closed, notes added, drafts waiting for approval, anything needing Baran.
@@ -277,13 +278,14 @@ Factual record of what was done, to reuse as worked examples. Decisions here are
 
 ## Rules
 
-- Execute Baran's instructions end to end without asking (see 0a). When a vendor or LL email gives explicit evidence (work done, LL confirms the fix or takes it over), add the note or close the ticket directly, then report it.
+- **No ticket is ever closed without Baran's explicit approval of that ticket** (30/11/2026). The case rules below (leaves, cosmetic, amenity, signage...) only shape the recommendation; they never authorise an automatic close. Do not propose new "auto-close" rules.
+- Execute Baran's instructions end to end without asking (see 0a). When a vendor or LL email gives explicit evidence (work done, LL confirms the fix or takes it over), add the note directly and propose the close, then report it.
 - **All SCA notes and closing notes in English.** Emails to French/Belgian LLs and vendors in French.
 - **Cleanliness (litter, bins full, dirty site) = LL**, except sites where Tesla has its own cleaning vendor (e.g. GSF Athena at Poitiers Sud) or an amenity operator (BK sites, e.g. Sénas, Dardilly Nord). Broken / unanchored equipment (bin pulled out, hole) = vendor repair.
-- Small debris in the technical zone (leaves under cabinets) -> techs clean during their visit, close without RFQ.
-- Sites planned for closure (e.g. Aire du Poulet de Bresse, closing next year) -> no investment, close cosmetic tickets.
-- Cosmetic damage on equipment that still works (cracked luminaire with working lighting) -> no intervention, close.
-- Signage issues without ICEing reports -> not urgent, close; think about the signage layout as a whole.
+- Small debris in the technical zone (leaves under cabinets) -> techs clean during their visit, no RFQ; recommend closing.
+- Sites planned for closure (e.g. Aire du Poulet de Bresse, closing next year) -> no investment; recommend closing cosmetic tickets.
+- Cosmetic damage on equipment that still works (cracked luminaire with working lighting) -> no intervention; recommend closing.
+- Signage issues without ICEing reports -> not urgent, recommend closing; think about the signage layout as a whole.
 - Never fill Bolt forms with invented data. Fix the correction code instead, or ask the user.
 - Never type credentials.
 - Report every ticket that could not be closed, with the exact SCA message.
