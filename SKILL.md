@@ -35,6 +35,10 @@ JS snippets referenced below are in [reference.md](reference.md).
 
 Never leave a message from Baran in the chat without an answer: if I cannot act (SCA logged out, missing info), say so in the thread.
 
+## 0d. PR / PO tracking (Baran, 30/11/2026)
+
+Baran writes every PR / PO he raises in his OneNote page **"To do 22/06"** (`SearchNotes` query `22/06`, page id `1-0c3696439dbe0ee026cc2bd0ffdf76b7!1-9dedb923-b15c-45aa-8921-2a32bb63daaa`). Each table row = `<Site : topic> | PR or PO or status | Warp link .../purchaseorder/<number>/edit`. Read it (`GetPageContent`, parse the `<tr>` rows) before saying a PO/PR exists or not, and before chasing a vendor about a PO. When Baran gives a new PR number, check it appears there; flag duplicates or missing rows to him. Do not edit the page.
+
 ## 0. Memory (always)
 
 The goal is to handle SCA tickets autonomously over time.

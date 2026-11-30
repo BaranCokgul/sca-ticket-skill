@@ -289,3 +289,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 ## Cosne-Cours-sur-Loire, France
 - Vendor: SPIE (Benoit Colle). Thread "Tesla | Cosne sur Loire, France | RFQ : Commande et installation de signalétique". LL asked for visibility (26/11).
 - 30/11/2026: SPIE sent 2 photos showing the signage installed (Tesla Supercharger direction sign + no-entry "sauf livraisons" sign). Photos in Desktop\SCA\Cosne-sur-Loire. Not an open SCA ticket.
+- 30/11/2026: PRs raised by Baran: Saint-Chamond #51922116 (SPIE BCOL26-123), Le Touquet #51922290 (SPIE BCOL26-122); SPIE confirmed, dates asked. Montmarault PR #51843739 (Circet signage) per OneNote. SCA notes added.

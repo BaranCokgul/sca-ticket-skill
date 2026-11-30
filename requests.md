@@ -113,3 +113,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Rodez | 'check les interlocuteurs, devis Dynamic/Circet nettoyage d'urgence, autres vendors ?' | contacts mapped in sites.md; 2 RFQs sent; SPIE Sud-Est as possible 3rd | in a LL dispute, limit vendor scope to the Supercharger area and ask to be notified before site visits.
 - Rodez | 'demande aussi a Benoit Colle, n'implique pas le LL' | RFQ sent to SPIE (Benoit), SCA note | Rodez: never contact the LL for vendor works (legal dispute).
 - Rodez | 'mets à jour le ticket : à court terme on va essayer de résoudre le sujet' | SCA note added (urgent cleaning in progress, legal on the long term) | -
+- PRs | 'PR #51922116 Saint-Chamond, #51922290 Le Touquet; je note toutes les PR/PO dans OneNote To do 22/06' | SPIE confirmed, 3 SCA notes; OneNote page read and cross-checked; rule 0d added | check OneNote To do 22/06 for PR/PO status.
