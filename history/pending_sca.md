@@ -6,3 +6,5 @@ Before processing, reload the dashboard: another session may already have done s
 ## Close
 
 ## Notes
+- Saint-Parres-aux-Tertres AC555305811138: "Circet (Abdellah Alami) confirmed works on 07/12/2026. Asked for the detailed scope, layout plan of the 3 masts and trench route to notify the LL (Frey), and the connection date (Tesla technician needed on site)."
+- Laxou AC5553065C9A99: "Circet civil works planned 14/12/2026. Tesla will order the 2 candelabra (part 1781633-00-A, Philips TownTune); LL refuses deliveries, asked Circet for their warehouse address."

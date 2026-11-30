@@ -108,6 +108,7 @@ Format:
 - LL Nhood/Auchan: Eric Pelegrin (now epelegrin@nhood.com), Frederic Mauvais (fmauvais@auchan.fr, technical). 11/05 request; 26/06 Pelegrin: OK in principle (asked who pays electricity: our own supply, no cost to them); 29/06: "si sur votre propre reseau, pas de sujet", technical/plans to Frederic Mauvais, never answered (network plans not received). Alain Gourmelon (Nhood) separate unpaid invoice topic.
 - Circet: Eric Paquet then Abdellah Alami. PO #46523490 (3,720 EUR HT) released 27/06. Supply of candelabra unclear: 05/10 summary says supply included, 09/11 brief says luminaires not in the quote (Tesla to order). No separate candelabra order in OneNote.
 - 30/11/2026: Abdellah: civil works 14/12/2026; asks if the 2 candelabra can be delivered directly on site. Decision with Baran.
+- 30/11/2026: replied to Abdellah: Tesla orders the 2 candelabra; LL refuses deliveries so no on-site delivery; asked Circet warehouse address + contact + hours. Tesla part number (Warp): 1781633-00-A "EU-Street Lamp PhilipsTownTune" (variant Lateral Top BDP265 vs Central Post Top 912300024159 not stated; no past PO line on it). Next: LL email (Nhood) once Circet answers.
 
 ## Le Bosc, France
 - Vendor: Circet, Robin Fourton.
@@ -186,6 +187,7 @@ Format:
 - LL Frey: Benjamin Perard (b.perard@frey.fr), Francois Lognone, Anissa Varoqui (Terranae). Thread superchargerhost "Supercharger Saint-Parres (Troyes Est) | Demande d'autorisation candelabre": 26/01 3 masts 5.4 m, RAL 7016 (grey, like existing); 25/02 LL authorisation with conditions: hot-mix asphalt (not cold), road marking and curbs restored identically, joint end-of-works inspection. March: works postponed twice (DICT). Last LL contact 20/03 (also asked if LL wants to sign the prevention plan).
 - Circet history: Christophe Delcambre (left), Teddy Riquart, then Eric Paquet (candelabra received 09/06, proposed 20/07, no works), now Abdellah Alami.
 - 30/11/2026: Abdellah: works scheduled 07/12/2026. LL to be informed.
+- 30/11/2026: asked Abdellah for full scope of the 07/12 works (sequence, duration, footprint), layout plan of the 3 masts + trench route (to notify Frey, reminded Frey conditions), and the connection date to our supply (Tesla technician needed on site; 07/12 if possible). Next: LL email (Frey) once Circet answers.
 
 ## Senlis, France
 - Tickets: AC555307D55901 potholes (closed)
