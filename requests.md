@@ -103,3 +103,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - 16:00 review | no new vendor/LL reply; Neil OOO | report posted in SCA bot | -
 - PC sleep | 'supprimer la mise en veille la semaine' | task 'SCA weekday no-sleep' + power_schedule.ps1: Mon-Fri no sleep on AC, Fri 20:00/weekend 30 min | -
 - 30/11 09:00 review | weekend: no vendor/LL reply on tracked tickets | summary + Falaise chase question posted in SCA bot | -
+- Falaise | (Teams 09:20) 'combien le devis ?' | answered 09:58 in thread (R2 quote breakdown; travel = 58%) - late: Cursor restarted, watcher was down | after a Cursor restart, section 00 must restart the watcher first.
