@@ -112,3 +112,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Brussels | 'ok bruxelles' | LL chase sent from superchargerhost (Baran cc) + SCA note | -
 - Rodez | 'check les interlocuteurs, devis Dynamic/Circet nettoyage d'urgence, autres vendors ?' | contacts mapped in sites.md; 2 RFQs sent; SPIE Sud-Est as possible 3rd | in a LL dispute, limit vendor scope to the Supercharger area and ask to be notified before site visits.
 - Rodez | 'demande aussi a Benoit Colle, n'implique pas le LL' | RFQ sent to SPIE (Benoit), SCA note | Rodez: never contact the LL for vendor works (legal dispute).
+- Rodez | 'mets à jour le ticket : à court terme on va essayer de résoudre le sujet' | SCA note added (urgent cleaning in progress, legal on the long term) | -
