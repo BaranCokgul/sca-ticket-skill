@@ -42,3 +42,4 @@ Format: `date | site | AC | issue | closing note (EN) | why / who decided`
 - 27/11 | Antwerp | AC55530726C39A | Landscaping / trees | Done by Facility Partner (PO #5101645032), Baran confirmed; Reeload told not needed | Baran
 - 27/11 | Lesquin | AC555307B3E857 | Overgrown landscaping (pine branches) | Novotel (Christian Lys) confirmed branches cut | review rule: LL confirms fix
 - 27/11 | Brest | AC555306D62CCE | Lighting out | Caused by a breaker in the TGBT, lighting working again; Circet told quote not needed | Baran (Teams SCA bot channel)
+- 30/11 | Clermont-Ferrand | AC5553081969D2 | Pre-departure "Landscaping" = seasonal dead leaves on bays/beds, no damage | "Seasonal dead leaves on the bays and planting beds, no damage. Cleanliness is LL scope, techs clear leaves near the equipment during visits. Closing." | Baran
