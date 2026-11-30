@@ -285,3 +285,7 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 30/11/2026: Baran raised PR #51837522 on the Dynamic quote. Dynamic confirmed (existing colour RAL 3001, date asked once PO received); Circet told quote not needed. SCA note added.
 - Transformer kiosk colour: RAL 3002 (exterior render + doors), per manufacturer drawings EPCO Mediterranee ARMC-2203337-14 (bon pour fabrication 01/08/2022), SharePoint CARCASSONNE - Geant Casino/02 ENGINEERING AND DRAWINGS/Partage Citeos/Poste de transformation. Dynamic corrected from RAL 3001 to RAL 3002 on 30/11.
 - 30/11/2026: SPIE (Benoit Colle) sent quotes for Le Touquet (BCOL26-122, sign removal + reinstallation) and Saint-Chamond (BCOL26-123, bin re-anchoring). SCA notes added; PR decision with Baran.
+
+## Cosne-Cours-sur-Loire, France
+- Vendor: SPIE (Benoit Colle). Thread "Tesla | Cosne sur Loire, France | RFQ : Commande et installation de signalétique". LL asked for visibility (26/11).
+- 30/11/2026: SPIE sent 2 photos showing the signage installed (Tesla Supercharger direction sign + no-entry "sauf livraisons" sign). Photos in Desktop\SCA\Cosne-sur-Loire. Not an open SCA ticket.
