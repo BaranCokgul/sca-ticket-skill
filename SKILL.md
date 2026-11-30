@@ -121,6 +121,21 @@ Requested by Baran on 26/11/2026. A local PowerShell timer (started in the chat,
 3. Extract rows with the `extractRows` snippet. The response is large and goes to a file, so read the file.
 4. Summarize for the user: total count, then priorities (safety/equipment > high severity > stale tickets with PO released and no update > amenities > site info to fix > quick closes > batches per vendor). Flag tickets with no AM note, misattributed sites, duplicates and out-of-scope countries.
 
+## 2b. Create a ticket (Baran, 30/11/2026, first example: Ussac AC5553081A022F)
+
+Use when a LL / vendor / technician reports an issue that has no SCA ticket yet.
+1. Search the site in "Search Customers" (top bar) and open it.
+2. Tab **Outstanding Work** > **New Activity**.
+3. Form "New Activity":
+   - **Add activity from template**: `Site Host Escalation` (most cases). Model stays `Supercharger V3`.
+   - **Equipment**: site-level item `Site : <Site>, France STE...`.
+   - **Symptom**: pick the matching `Concern (...)`, e.g. `Concern (Site Lighting Issue)` for lighting (the template default is `Concern (Property Cleanliness)`, replace it).
+   - **Owner Narrative**: short description in English (e.g. "3 out of 5 lightning poles seems to not work, can we please check set-up").
+   - **Correction Code**: generally `SCS-32-1001 — Site - Repair [Other]` (damage cases).
+   - Preparation `Parts Review`, Severity `Low`, Failure Date = today (defaults kept).
+4. **Create Activity**. The activity opens (Activity Number `AC...`): then add the internal note / photos as usual.
+- Ussac example result: Activity 135922223 / AC5553081A022F, Field Service source, Status Open, Fault Mode not set.
+
 ## 3. Add an internal work note
 
 On the ticket page, fill the textarea with placeholder "Add additional internal work notes." and click **Save Activity** (the small icon button next to the field is a filter, not submit). Verify that the note appears under "Internal Work Notes". Notes are written in English, **without a date prefix** (SCA already shows the date under each note; Baran, 27/11/2026).

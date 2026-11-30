@@ -125,3 +125,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Tokens | 'checke les consommations de token, pas aussi intensif, activer quand je t'envoie alerte' -> chose alert mode with 9/13/16 reviews + new chat every morning | event + hourly ticks disabled in review_timer.ps1; SKILL.md section 01 token economy | -
 - Montmarault | 'mail au LL (a-t-il enlevé la signalétique ?), dis à David que c'est le LL, déplacement facturable, close: poteau enlevé donc plus de risque' | David informed; LL draft (Herve Adam, cc Juliette Frossard + Baran) shown for OK; ticket closed | -
 - Montmarault | 'osef le mail au LL, pas de sujet à présent' | LL draft deleted | -
+- Ussac | 'je vais t'apprendre à créer un ticket' | procedure recorded in SKILL.md 2b (search site > Outstanding Work > New Activity > Site Host Escalation > Concern symptom > English narrative > Site - Repair [Other] > Create Activity) | create tickets for LL/tech reports not in SCA.
