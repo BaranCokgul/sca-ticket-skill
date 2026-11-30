@@ -102,3 +102,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Aalst | (Teams 15:53) 'Top envoie' | LL chase sent from superchargerhost + SCA note | -
 - 16:00 review | no new vendor/LL reply; Neil OOO | report posted in SCA bot | -
 - PC sleep | 'supprimer la mise en veille la semaine' | task 'SCA weekday no-sleep' + power_schedule.ps1: Mon-Fri no sleep on AC, Fri 20:00/weekend 30 min | -
+- 30/11 09:00 review | weekend: no vendor/LL reply on tracked tickets | summary + Falaise chase question posted in SCA bot | -
