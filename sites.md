@@ -212,6 +212,8 @@ Format:
 
 ## Tournus, France
 - Tickets: AC555307DD2FE2 bin to replace (closed)
+- Off-SCA topic: soil erosion (ravinement) along the concrete curb behind the stalls, trench of several metres, guardrail starting to lean; flagged by local FSD. 26/10 Baran asked HQ (Joris Jansen): "not too critical, improve with limited effort, handle locally". 20/11 RFQ to SPIE Michel Oribe (backfill/compact + refix guardrail, check/clean drain, protect slope + extra drainage). No reply as of 30/11; not in the 30/11 SPIE chase.
+- 30/11/2026: chased Michel Oribe (SPIE, forward of the 20/11 mail with photos). Same RFQ sent separately to Circet (Robin Fourton) and Bouygues ES (Franck Petit, cc Alexis Duclou), with the 2 photos (Desktop\SCA\Tournus). Subject "Tesla | Tournus, France | RFQ : Ravinement du talus".
 - 20/11/2026: Baran emailed Michel about the embankment erosion behind the posts.
 - 26/11/2026: bins in good condition, ticket closed (fault mode F-0154 required).
 
