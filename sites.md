@@ -131,6 +131,7 @@ Format:
 ## Magnant, France
 - Tickets: AC555307FE9111 coffee machine siphon clogged (closed)
 - 25/11/2026: closed `Resolved.` (amenity rule).
+- Temporary restroom module (winter peak): rented from SESAB Strasbourg / Groupe Sebach (Hakim Zouad, Ilyès Kaddouri, contact67@sesab.fr), order 29503335. Site prep + connection by SPIE (Benoit Collé, PO #51004655, 20,758.90 EUR, includes bins/basin enclosure); on-site receiver = Richard Billault (Billault TP, 07 60 13 40 33). Baran had told SPIE: cables ready / presence on 02/12 for the connection. SESAB (30/11): delivery Tuesday 01/12 "as agreed", needs a platform + crane-truck access; rental contract + check-in report to validate within 24 working hours of delivery. BK to put temporary signage. Bins enclosure finalised 15/12. No written trace of a 02/12 delivery agreed with Sebach (Sebach PO #49227813, 6,882 EUR, 3 months Dec-Feb, no date). 30/11 16:45: replied to SESAB (cc Hakim): Baran had 02/12 in mind (SPIE connection date), asked why 01/12 and whether 02/12 possible at no extra cost.
 
 ## Montélimar, France
 - Vendor: Circet, Robin Fourton (cc Alain Quiles).
