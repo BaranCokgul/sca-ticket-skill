@@ -146,7 +146,7 @@ Format:
 - 25/11/2026: note added (saved twice by mistake, the duplicate should be deleted).
 - 26/11/2026: quote chased with Robin + Anthony on the RFQ thread. Note added.
 - 26/11/2026: Circet (David Simonin, david.simonin@circet.fr) sent the quote, can intervene the day after PO. Baran raising the PO.
-- 30/11/2026: PO released (PR #51843739, 550 EUR). David Simonin informed (cc Robin, Anthony), date + photos asked. SCA note.
+- 30/11/2026: PO released (PR #51843739, 550 EUR). David Simonin informed (cc Robin, Anthony), date + photos asked. SCA note. 30/11 15:49 David went on site: no signage panel found at all, called Robin. SCA note + Teams question to Baran (sign stolen/removed or wrong spot?).
 
 ## Narbonne Sud, France
 - Vendors consulted: Circet (Robin Fourton), SPIE (Michel Oribe, Benoit Collé), Facility Partner (Frédéric Job, asked whether they work in France).
