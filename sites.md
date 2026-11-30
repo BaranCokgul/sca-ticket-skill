@@ -163,6 +163,7 @@ Format:
 - Tesla: Lina Vitolo (EMEA Legal), Quentin Vanpeene (Development FR), Amine Mejbar (kiosk rollout). Lawyers: Adema Avocats, Parna Sereshgi + Valerie Desforges. Kiosk: Fuzed (Kevin Hamel, Sarah Denhez), install by Circet. Maintenance vendors listed: Dynamic, EMTSE.
 - LL refuses, legal dispute (contract not recognised by the new occupant). Kiosk + bins on hold.
 - 30/11/2026: urgent cleaning RFQs sent to Dynamic (Arthur Silva) and Circet (Robin), scope limited to the Supercharger area, notify before going on site. SCA note added. RFQ also sent to SPIE (Benoit Colle) on Baran's request. Do not involve the LL.
+- 30/11/2026: Robin (Circet) replied: had already reported cleaning / green spaces and the owner's dissatisfaction during the kiosk site visit; asks to do cleaning together with the kiosk (on hold); proposes a call. Decision with Baran.
 
 ## Roissy (Van der Valk Paris CDG), France
 - LL: Van der Valk, Lila Khrouf. Address Avenue du Bois de la Pie (not the Hyatt). Thread "VdV Roissy - Tesla - gate access".
