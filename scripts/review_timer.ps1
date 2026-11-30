@@ -4,6 +4,10 @@ Get-CimInstance Win32_Process -Filter "Name='powershell.exe' or Name='pwsh.exe'"
   ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
 
 $slots = @('09:00', '13:00', '16:00')
+# Alert mode (30/11/2026): every tick is a full agent turn on the whole chat context, so only Baran's
+# Teams messages and the review slots wake the agent. Mails are batched into the next review.
+$enableEvents = $false
+$enableQuick = $false
 $quickEveryMin = 60
 $quickStart = [TimeSpan]::Parse('08:00')
 $quickEnd = [TimeSpan]::Parse('19:00')
@@ -94,6 +98,7 @@ while ($true) {
     }
   } catch {}
 
+  if (-not $enableEvents) { $pending.Clear() }
   if ($pending.Count -and ($now - $lastEventTick).TotalSeconds -ge $eventDebounceSec) {
     EventTick (($pending | Select-Object -First 5) -join ' || ')
     $pending.Clear()
@@ -108,7 +113,7 @@ while ($true) {
       Tick
       $lastTick = $now
     }
-    elseif ($now.DayOfWeek -notin 'Saturday', 'Sunday' -and $now.TimeOfDay -ge $quickStart -and $now.TimeOfDay -lt $quickEnd) {
+    elseif ($enableQuick -and $now.DayOfWeek -notin 'Saturday', 'Sunday' -and $now.TimeOfDay -ge $quickStart -and $now.TimeOfDay -lt $quickEnd) {
       $lastCheck = @((Get-Stamp $quickFile $now.AddHours(-1)), $lastReview) | Sort-Object -Descending | Select-Object -First 1
       if (($now - $lastCheck).TotalMinutes -ge $quickEveryMin -and ($now - $lastQuickTick).TotalMinutes -ge $quickEveryMin) {
         QuickTick

@@ -19,19 +19,26 @@ JS snippets referenced below are in [reference.md](reference.md).
 1. **Timer**: check the terminals folder; if `review_timer.ps1` is not running, start it (see 0b, "Start the timer").
 2. **SCA bot channel (the chat)**: `ListChannelMessages` with `include_replies: true` (team `c7392c17-827b-46f9-a22f-5a1397e62231`, channel `19:HguLtlDj-MhEZ5WNBzm9Xcykbhk_oKHRONSZKwRoypI1@thread.tacv2`). Every message or reply from Baran (author_id `064f7f49-19a4-473c-91a6-859a9bf5ff45`) newer than my last post in that thread is an instruction not yet handled: do it, then answer in the same thread. Also list my own unanswered questions still waiting for him.
 3. **Mails**: `MailSearch` main mailbox + `shared_mailbox: superchargerhost@tesla.com` since `.last_quick` (or `.last_review` if later), apply 0b.
-4. **Teams chats**: `ListChats` (limit 20) and read the ones with a new message since `.last_quick` that mention a site, vendor or LL of `watch_keywords.txt`.
+4. **Teams chats**: `ListChats` (limit 10) and read only the ones with a new message since `.last_quick` that mention a site, vendor or LL of `watch_keywords.txt`.
 5. Process `history/pending_sca.md`, then write `.last_quick`, save (`scripts/save.ps1`), and post one summary in the SCA bot channel only if something changed.
 
 **How Baran reads / writes the chat**: Teams (PC or phone) > team **"SCA - Bot"** > channel **"SCA bot channel"**. My posts come from the Nova bot ("Sent by Baran Cokgul" footer), which triggers his phone notification. He answers by replying in the thread of a message, or with a new post. His own posts never raise a toast: they are caught by `scripts/teams_read.ps1` (Teams local cache) and by step 2 above.
 
-**Response times (commitment)**
+**Response times (commitment, alert mode since 30/11/2026)**
 | Trigger | Detection | Answer |
 | --- | --- | --- |
-| Baran writes in the SCA bot channel | ~30 s (chat tick) while the PC is on with this Cursor chat open | do the action and reply in the thread within ~5 min; if it takes longer (SCA login, photos), post "je m'en occupe" first |
-| Mail / Teams toast with a watched keyword | ~30 s + 2 min debounce (event tick) | ticket updated + Teams post within ~10 min |
-| Missed toast (focus mode, notifications off) | hourly quick check 08:00-19:00 weekdays | same |
+| Baran writes in the SCA bot channel | ~30 s (chat tick) while the PC is on with the Cursor chat open | do the action and reply in the thread within ~5 min; if it takes longer (SCA login, photos), post "je m'en occupe" first |
+| Vendor / LL mails | not watched in real time (event + hourly ticks disabled in `review_timer.ps1`: `$enableEvents` / `$enableQuick`) | batched at the next review |
 | Scheduled reviews | 09:00 / 13:00 / 16:00 weekdays | full report |
 | PC off or chat closed | nothing runs | caught up by step 00 at the next session |
+
+## 01. Token economy (Baran, 30/11/2026, "pas aussi intensif")
+
+Every tick is a full agent turn that re-reads the whole chat, so cost grows with chat length and tick count.
+- **New chat every morning**: Baran opens a fresh chat with `/sca-tickets`; step 00 rebuilds context from the skill files (`sites.md`, `requests.md`, `history/`). Never rely on chat memory: write everything worth keeping to the files.
+- **Alert mode**: only chat ticks (Baran on Teams) and the 3 review slots wake the agent. Do not re-enable event/quick ticks without Baran's OK. If re-enabled, drop generic keywords (Supercharger, devis, RFQ, SCA, BK, R2, Gap, Mons, Dynamic) and ignore short thank-you mails.
+- **Light reads**: `MailSearch` with minimal `fields` (no `body` unless the preview is not enough), small `top`; Teams `ListChannelMessages` with a small `limit`; never `SearchMessages` broadly; parse large outputs from the saved file with PowerShell instead of reading them whole.
+- **Trivial updates** (thanks, "PO received", acknowledgements): no Teams post, no SCA note, just update `.last_quick`.
 
 Never leave a message from Baran in the chat without an answer: if I cannot act (SCA logged out, missing info), say so in the thread.
 
