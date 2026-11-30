@@ -88,6 +88,7 @@ Format:
 - 26/11/2026: RFQ sent separately to R2 (Nicolas Vatbled), Circet (Robin Fourton, cc Arnaud Bureau) and SPIE (Michel Oribe), 5 photos each.
 - 26/11/2026: Robin confirmed site built in 2025 by Arnaud, asked if the post front panel (plastron) should be replaced, asked Arnaud to quote. Baran replied himself: plastron not needed (handled by Service), focus on the massif.
 - 26/11/2026: R2 sent a quote, intervention possible 21/12/2026. SPIE pending.
+- 30/11/2026: Baran prefers Circet (simpler). Circet chased on the thread (Robin + Arnaud) incl. warranty question. Note: R2 quote mostly travel costs (far away).
 
 ## Futuroscope (Poitiers), France
 - Tickets: AC555307EBB812 site access badly described (assigned)
@@ -274,3 +275,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - Tickets: AC555307F23385 marker graffiti on transformer kiosk doors (waiting vendor)
 - 26/11/2026: RFQs sent separately to Dynamic (Arthur Silva, cc teslamaintenance@dynamiceu.com) and Circet (Robin Fourton), with photo.
 - 27/11/2026: Arthur Silva acknowledged, quote to follow. SCA note added.
+- 30/11/2026: Dynamic quote received (graffiti removal + repaint), asks to confirm RAL 3001. Decision asked to Baran.

@@ -6,3 +6,5 @@ Before processing, reload the dashboard: another session may already have done s
 ## Close
 
 ## Notes
+- Falaise AC5553079D6F14: R2 quote received 26/11 (intervention possible 21/12). Circet chased 30/11 for their quote and asked whether the foundation repair is covered by their 2025 build warranty.
+- Carcassonne AC555307F23385: Dynamic quoted the graffiti removal and repainting (30/11), asking to confirm RAL 3001. Waiting for Baran's decision and the Circet quote.
