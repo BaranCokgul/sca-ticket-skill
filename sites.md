@@ -247,6 +247,7 @@ Format:
 - 27/10/2026: keypad reported to LL; 02/11 Bartholomeus "no malfunction on our side".
 - 20/11/2026: posts 2C/2D taped off; 23/11 Matterazzo: truck unloading 30 min.
 - AC555307F84C96: 3 reports (09/11, 25/11 x2) keypad not working, 5 min wait at intercom. 26/11: reply draft to Bartholomeus/Matterazzo with 2 photos (superchargerhost), waiting approval.
+- 30/11/2026: no reply to the 26/11 chase; new chase sent after Baran's OK (check digicode, confirm code). SCA note added.
 
 ## Other open tickets without action yet (25/11/2026)
 Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarlier x2, Deauville, Tournus, Riom, Rivesaltes (stones), Carcassonne (vandalism), Le Touquet, Poulet de Bresse, Tossiat, Moulins-lès-Metz, Saint-Chamond, Chilly-Mazarin x2, Champfleury, Sénas x2 (AC555307A7F072 is really snack vending machines, to close/reassign), Gallargues x3, Aire-sur-l'Adour. Out of scope, to reassign: Tanger AC555307BA5820, Psathopyrgos AC55530803B673. Mons: kept open by user.
