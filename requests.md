@@ -106,3 +106,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Falaise | (Teams 09:20) 'combien le devis ?' | answered 09:58 in thread (R2 quote breakdown; travel = 58%) - late: Cursor restarted, watcher was down | after a Cursor restart, section 00 must restart the watcher first.
 - Falaise | (Teams 10:09) 'Oui Circet plus simple, dernier mail date de quand ?' | last Circet exchange 26/11; Circet chased (warranty question) | -
 - 30/11 10:40 | 'connecte-toi sur SCA, vois les nouveaux tickets + mails/Teams' | SCA logged in: 28 tickets, no new one; Falaise + Carcassonne notes added; no new vendor/LL mail | -
+- Carcassonne | 'PR fait sur le devis Dynamic (PR #51837522)' | Dynamic confirmed + date asked, Circet told not needed, SCA note | when Baran raises a PR: confirm to the vendor, cancel other RFQs, note the PR on the ticket.

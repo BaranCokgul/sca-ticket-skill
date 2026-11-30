@@ -276,3 +276,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 26/11/2026: RFQs sent separately to Dynamic (Arthur Silva, cc teslamaintenance@dynamiceu.com) and Circet (Robin Fourton), with photo.
 - 27/11/2026: Arthur Silva acknowledged, quote to follow. SCA note added.
 - 30/11/2026: Dynamic quote received (graffiti removal + repaint), asks to confirm RAL 3001. Decision asked to Baran.
+- 30/11/2026: Baran raised PR #51837522 on the Dynamic quote. Dynamic confirmed (existing colour RAL 3001, date asked once PO received); Circet told quote not needed. SCA note added.
