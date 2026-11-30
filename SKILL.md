@@ -133,8 +133,12 @@ Use when a LL / vendor / technician reports an issue that has no SCA ticket yet.
    - **Owner Narrative**: short description in English (e.g. "3 out of 5 lightning poles seems to not work, can we please check set-up").
    - **Correction Code**: generally `SCS-32-1001 — Site - Repair [Other]` (damage cases).
    - Preparation `Parts Review`, Severity `Low`, Failure Date = today (defaults kept).
-4. **Create Activity**. The activity opens (Activity Number `AC...`): then add the internal note / photos as usual.
-- Ussac example result: Activity 135922223 / AC5553081A022F, Field Service source, Status Open, Fault Mode not set.
+   - **Select an equipment**: click the first item, generally `Site : <Site>` (site level).
+4. **Create Activity**. The ticket now shows under Outstanding Work, Preparation `Parts Review`.
+5. **Assign the technician**: on the site, open **Service History**, take the last technician who visited (Ussac: Thomas Simon, 18/11) and set him as Preparation Owner on the ticket.
+6. **Photos**: if the LL / reporter sent photos, attach them to the ticket (Attachments).
+7. **Teams to the technician** (from Baran's account, `SendChatMessage`, existing 1:1 chat via `SearchUsers` > chat id, `hide_signature: true`): "Salut <prénom>, pour info j'ai créé un ticket (<activity-detail link>) pour ta prochaine SV sur <site>, tu pourrais checker <point> ?"
+- Ussac example: Activity 135922223 / AC5553081A022F, assigned Thomas Simon (thsimon, chat 19:064f7f49-..._43702aa2-bc8d-4e77-9bd7-6ce551de3377@unq.gbl.spaces), message sent 30/11.
 
 ## 3. Add an internal work note
 

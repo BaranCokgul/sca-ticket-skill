@@ -314,3 +314,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 26/11/2026: AC555307AED233 bent sign pole near 7D closed (signage layout to rethink, not urgent).
 - 30/11/2026 18:13: LL (L. Brossard) mail to Fuzed (Sarah Denhez), cc Amine, superchargerhost, Baran, Kevin Hamel: 3 of the 5 lighting poles on the Tesla charging area are out, only hotel spill light; asks repair + check of the 2 working ones (2 inline photos). Baran to teach how to create an SCA ticket.
 - 30/11/2026: Baran created SCA ticket AC5553081A022F (activity 135922223), template Site Host Escalation, symptom Concern (Site Lighting Issue), equipment Site Ussac STE20170721-00294, narrative '3 out of 5 lightning poles seems to not work, can we please check set-up'. Next: vendor / Fuzed follow-up.
+- 30/11/2026: ticket assigned to Thomas Simon (last SV 18/11), LL photos attached by Baran; Teams sent to Thomas asking to check lighting at next SV.

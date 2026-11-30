@@ -126,3 +126,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Montmarault | 'mail au LL (a-t-il enlevé la signalétique ?), dis à David que c'est le LL, déplacement facturable, close: poteau enlevé donc plus de risque' | David informed; LL draft (Herve Adam, cc Juliette Frossard + Baran) shown for OK; ticket closed | -
 - Montmarault | 'osef le mail au LL, pas de sujet à présent' | LL draft deleted | -
 - Ussac | 'je vais t'apprendre à créer un ticket' | procedure recorded in SKILL.md 2b (search site > Outstanding Work > New Activity > Site Host Escalation > Concern symptom > English narrative > Site - Repair [Other] > Create Activity) | create tickets for LL/tech reports not in SCA.
+- Ussac | 'select equipment Site, assign last technician from Service History, add LL photos, Teams msg to technician' | procedure added to SKILL 2b; Teams sent to Thomas Simon | -
