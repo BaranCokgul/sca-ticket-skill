@@ -22,7 +22,7 @@ Format:
 - Tickets: AC55530726C39A vegetation on cabinet (waiting vendor)
 - 25/11/2026: Facility Partner replied, intervention in the coming days, date to follow. Note added in SCA.
 - 30/11/2026: Reeload (Guilhem Verstraeten) installed the 2 bins (PO #5101581064), report attached; Baran thanked. No open ticket for it.
-- 30/11/2026 Carcassonne: Dynamic can attend 01/12, done by 02/12; Baran answered PR #51837522 must be approved first (chasing approver). 14:54 PO released (890 EUR, approved by Paige); schedule confirmed to Arthur, before/after photos requested; SCA note added.
+- 30/11/2026 Carcassonne: Dynamic can attend 01/12, done by 02/12; Baran answered PR #51837522 must be approved first (chasing approver). 14:54 PO released (890 EUR, approved by Paige); schedule confirmed to Arthur, before/after photos requested; SCA note added. 15:16 Arthur clarified scope = kiosk doors only (not exterior); confirmed doors only.
 - 30/11/2026 Rodez: SPIE (Benoit Collé) quote for urgent cleaning; Baran declined (too expensive). 14:47 Benoit asks for a target budget so his subcontractor can align; asked Baran on Teams.
 
 ## Arc-sur-Tille, France
