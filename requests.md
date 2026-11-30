@@ -114,3 +114,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Rodez | 'demande aussi a Benoit Colle, n'implique pas le LL' | RFQ sent to SPIE (Benoit), SCA note | Rodez: never contact the LL for vendor works (legal dispute).
 - Rodez | 'mets à jour le ticket : à court terme on va essayer de résoudre le sujet' | SCA note added (urgent cleaning in progress, legal on the long term) | -
 - PRs | 'PR #51922116 Saint-Chamond, #51922290 Le Touquet; je note toutes les PR/PO dans OneNote To do 22/06' | SPIE confirmed, 3 SCA notes; OneNote page read and cross-checked; rule 0d added | check OneNote To do 22/06 for PR/PO status.
+- Laxou / St-Parres | 'check LL exchanges + Eric Paquet, Laxou candelabra delivery?, LL principle validated?' | history rebuilt in sites.md; Frey validated St-Parres with conditions (25/02); Nhood validated Laxou in principle (26/06), technical part never confirmed | -
