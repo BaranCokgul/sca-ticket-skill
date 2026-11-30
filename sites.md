@@ -145,6 +145,7 @@ Format:
 - 25/11/2026: note added (saved twice by mistake, the duplicate should be deleted).
 - 26/11/2026: quote chased with Robin + Anthony on the RFQ thread. Note added.
 - 26/11/2026: Circet (David Simonin, david.simonin@circet.fr) sent the quote, can intervene the day after PO. Baran raising the PO.
+- 30/11/2026: PO released (PR #51843739, 550 EUR). David Simonin informed (cc Robin, Anthony), date + photos asked. SCA note.
 
 ## Narbonne Sud, France
 - Vendors consulted: Circet (Robin Fourton), SPIE (Michel Oribe, Benoit Collé), Facility Partner (Frédéric Job, asked whether they work in France).
@@ -302,3 +303,5 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - Vendor: SPIE (Benoit Colle). Thread "Tesla | Cosne sur Loire, France | RFQ : Commande et installation de signalétique". LL asked for visibility (26/11).
 - 30/11/2026: SPIE sent 2 photos showing the signage installed (Tesla Supercharger direction sign + no-entry "sauf livraisons" sign). Photos in Desktop\SCA\Cosne-sur-Loire. Not an open SCA ticket.
 - 30/11/2026: PRs raised by Baran: Saint-Chamond #51922116 (SPIE BCOL26-123), Le Touquet #51922290 (SPIE BCOL26-122); SPIE confirmed, dates asked. Montmarault PR #51843739 (Circet signage) per OneNote. SCA notes added.
+
+- 30/11/2026 Le Touquet AC555307F303CD / Saint-Chamond AC555307FF8B53: POs released (PR #51922290 1,387.80 EUR / PR #51922116 1,261.80 EUR). SPIE Benoit Colle (cc Michel) informed, dates + photos asked. SCA notes.
