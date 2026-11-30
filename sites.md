@@ -158,7 +158,11 @@ Format:
 - 26/11/2026: the email did not work. EV Connexion is a Spanish company; Andrea calls them instead. Topic closed on our side (ticket already closed).
 
 ## Rodez, France
-- LL refuses, legal dispute. Kept open.
+- Site: Chateau de Fontanges, Route de Conques, 12850 Onet-le-Chateau, TRT 29983, 6 V3 stalls + 1 AC 22 kW, opened 05/2023. Contract: free loan for use (pret a usage) 15 years, signed 2022 with SAS Chateau de Fontanges (liquidated).
+- Occupant / owner side: Mehdi Smaine (06 77 20 54 09, lucyholding12@gmail.com), Sylvie Ramalho (sramalho.chateau12@gmail.com, refused the Fuzed kiosk works on 23/11), reception@chateaudefontanges.com, technical contact Vernhiet (technique@lbdi-hotel.com). Former company liquidator: SELARL Bleu Sud (via Adema).
+- Tesla: Lina Vitolo (EMEA Legal), Quentin Vanpeene (Development FR), Amine Mejbar (kiosk rollout). Lawyers: Adema Avocats, Parna Sereshgi + Valerie Desforges. Kiosk: Fuzed (Kevin Hamel, Sarah Denhez), install by Circet. Maintenance vendors listed: Dynamic, EMTSE.
+- LL refuses, legal dispute (contract not recognised by the new occupant). Kiosk + bins on hold.
+- 30/11/2026: urgent cleaning RFQs sent to Dynamic (Arthur Silva) and Circet (Robin), scope limited to the Supercharger area, notify before going on site. SCA note added. Other possible vendor in the area: SPIE Sud-Est (Michel Oribe).
 
 ## Roissy (Van der Valk Paris CDG), France
 - LL: Van der Valk, Lila Khrouf. Address Avenue du Bois de la Pie (not the Hyatt). Thread "VdV Roissy - Tesla - gate access".
