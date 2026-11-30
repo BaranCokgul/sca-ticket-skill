@@ -145,6 +145,7 @@ Format:
 - 29/10/2026: Robin asked to cut inside or also in front of the fence, and whether to clean the ground.
 - 26/11/2026: three separate emails: Circet (scope inside ZT + in front of fence + full ground cleaning), SPIE (Michel, cc Benoit), Facility Partner. 3 photos each.
 - 26/11/2026: Circet sent the quote, intervention maintained on 27/11, PO to follow. Facility Partner declined (no France activity, Belgium only).
+- 30/11/2026: Baran goes with Facility Partner (FP26-0398), PO after supplier entity extension to Tesla France. Circet asked whether the 27/11 intervention took place (to clarify vs the PO promise); SPIE told not needed.
 
 ## Poitiers Sud, France
 - Tickets: AC555307CB3140 toilets out of order, door stuck open (closed)

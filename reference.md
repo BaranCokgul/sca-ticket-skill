@@ -134,3 +134,17 @@ $d="C:\Users\bcokgul\OneDrive - Tesla\Desktop\<Folder>"; New-Item -ItemType Dire
 $src=(Get-ChildItem "$env:USERPROFILE\Downloads" -Filter *.tmp | Sort-Object LastWriteTime -Descending | Select-Object -First 1).FullName
 Copy-Item $src "$d\<Site>_<topic>_<AC>.jpg"; Remove-Item "$env:USERPROFILE\Downloads\*.tmp"
 ```
+
+## addNotesBatch (any SCA page, preferred for several tickets)
+
+Navigates inside the Angular app without reloading (history.pushState + popstate), so one Runtime.evaluate can add notes on many tickets. Set `items` = [[AC, note], ...] and a CDP `timeout` of ~60 s per ticket. 17 notes in a row worked on 30/11/2026.
+
+```js
+(async()=>{const sleep=ms=>new Promise(r=>setTimeout(r,ms));const items=[['AC...','...']];const out=[];
+for(const [id,note] of items){history.pushState({},'','/service/service-home/activity-detail/'+id);dispatchEvent(new PopStateEvent('popstate'));let t;
+for(let i=0;i<40;i++){await sleep(1000);if(document.body.innerText.includes('Activity Number:'+id)){t=[...document.querySelectorAll('textarea')].find(x=>x.placeholder&&x.placeholder.startsWith('Add additional'));if(t)break;}}
+if(!t){out.push(id+': not ready');continue;}if(document.body.innerText.includes(note.slice(0,50))){out.push(id+': already');continue;}
+await sleep(5000);t.click();t.focus();t.value=note;t.dispatchEvent(new Event('input',{bubbles:true}));t.dispatchEvent(new Event('change',{bubbles:true}));await sleep(1500);
+const b=[...document.querySelectorAll('button')].find(x=>x.innerText.trim()==='Save Activity');if(!b){out.push(id+': no btn');continue;}b.click();let ok=false;for(let i=0;i<20;i++){await sleep(1000);if(document.body.innerText.includes(note.slice(0,50))){ok=true;break;}}out.push(id+': '+(ok?'saved':'not confirmed'));}
+return out.join('\n')})()
+```
