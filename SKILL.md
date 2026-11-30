@@ -287,3 +287,5 @@ Factual record of what was done, to reuse as worked examples. Decisions here are
 - PO released but no intervention date -> chase the vendor on the existing email thread (reply all) and quote the PO number and amount.
 - One email per company: never put vendors from different companies in the same email (to, cc or bcc), even when several companies are consulted on the same topic. Colleagues of the same company can be in copy.
 - Emails to landlords: draft in superchargerhost (shared_mailbox), Baran in cc, show it to Baran and send only after his OK. Subject `Tesla | <Site>, <Country> | <Issue>`, written in French for French and Belgian sites.
+
+- Colour of a transformer kiosk (paint, graffiti): look in SharePoint `<site>/02 ENGINEERING AND DRAWINGS/Partage <IP>/Poste de transformation/` for the manufacturer drawings (e.g. EPCO `ARMC-...pdf`, `bon pour fabrication`): the title block gives `Enduit Ext.` and `Huisseries` RAL codes. Do not rely on a vendor's photo guess (Carcassonne: photo said RAL 3001, drawings say RAL 3002).

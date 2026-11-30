@@ -107,3 +107,4 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Falaise | (Teams 10:09) 'Oui Circet plus simple, dernier mail date de quand ?' | last Circet exchange 26/11; Circet chased (warranty question) | -
 - 30/11 10:40 | 'connecte-toi sur SCA, vois les nouveaux tickets + mails/Teams' | SCA logged in: 28 tickets, no new one; Falaise + Carcassonne notes added; no new vendor/LL mail | -
 - Carcassonne | 'PR fait sur le devis Dynamic (PR #51837522)' | Dynamic confirmed + date asked, Circet told not needed, SCA note | when Baran raises a PR: confirm to the vendor, cancel other RFQs, note the PR on the ticket.
+- Carcassonne | 'checke le RAL exact du transfo dans les dossiers techniques' | EPCO drawings: RAL 3002 (render + doors); Dynamic corrected | lesson added in SKILL.md.
