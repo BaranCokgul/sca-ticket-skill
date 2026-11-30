@@ -308,3 +308,8 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 30/11/2026: PRs raised by Baran: Saint-Chamond #51922116 (SPIE BCOL26-123), Le Touquet #51922290 (SPIE BCOL26-122); SPIE confirmed, dates asked. Montmarault PR #51843739 (Circet signage) per OneNote. SCA notes added.
 
 - 30/11/2026 Le Touquet AC555307F303CD / Saint-Chamond AC555307FF8B53: POs released (PR #51922290 1,387.80 EUR / PR #51922116 1,261.80 EUR). SPIE Benoit Colle (cc Michel) informed, dates + photos asked. SCA notes.
+
+## Ussac (Brive), France
+- LL: Hotel Mercure & Hotel F1 Brive Ussac, Le Griffolet 19270 Ussac. Laurent Brossard (Directeur, Laurent.BROSSARD@accor.com, H0358-gm@accor.com, 05 55 86 36 36), Laurent Colmant (Mercure Brive).
+- 26/11/2026: AC555307AED233 bent sign pole near 7D closed (signage layout to rethink, not urgent).
+- 30/11/2026 18:13: LL (L. Brossard) mail to Fuzed (Sarah Denhez), cc Amine, superchargerhost, Baran, Kevin Hamel: 3 of the 5 lighting poles on the Tesla charging area are out, only hotel spill light; asks repair + check of the 2 working ones (2 inline photos). Baran to teach how to create an SCA ticket.
