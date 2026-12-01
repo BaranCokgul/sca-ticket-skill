@@ -134,3 +134,5 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - 01/12/2026 | Rodez | 'au dessous de 1000 c'est chaud a Spie' (Baran told SPIE himself) | recorded, note queued | pattern: target budget given by Baran
 - 01/12/2026 | Aix Beaumanoir | 'aide-moi a drafter une reponse sur ce que tu sais' (Orfea questions via JLL) | reply_all draft in Baran mailbox, not sent | pattern: non-SCA draft for review
 - 01/12/2026 | Carcassonne | 'mail recu par Arthur, resolu, je vais close le ticket pour info' | logged Dynamic completion (graffiti removed, doors repainted, report), Baran closes AC555307F23385 himself | pattern: vendor completion evidence -> close
+- 01/12/2026 | Rodez | 'on attend le devis de Circet, trop cher a date la' (Teams) | SCA note, nothing sent to Dynamic/SPIE, asked whether to chase Robin tomorrow | pattern: vendor quote too high -> wait for the other vendors
+- 01/12/2026 | all | 'check les dernieres interactions/ticket et update si besoin' | 4 pending SCA notes added, Teams reply, Begles logged | pattern: check + update

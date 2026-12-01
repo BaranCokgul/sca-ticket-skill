@@ -323,3 +323,6 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 01/12/2026 Aix-en-Provence Beaumanoir (acoustic dispute, Mme Carole Pernice, bat. 6 entree 1 Parc Beaumanoir II, lawyer Me Jerome Paschal): JLL (Doryan Mazoin) consulted Orfea Acoustique (Gabriel Autissier), quote promised by 02/12 evening. Reply drafted (Baran mailbox, not sent): ~200 sessions/day (36k over 6 months, 12 posts), 24/7, public, transformer + posts (sound trap on transformer Feb 2026), measurement via the lawyer. Busiest weekday still unknown.
 - 01/12/2026 Rodez: Dynamic (Arthur Silva) quoted 1,990 EUR (available Mon 07/12), then 1,840 EUR after Baran asked for a discount. SPIE revised quote (<1000 target) still pending. Choice asked to Baran.
 - 01/12/2026 Dardilly: Jessica Kroger (BK) sent 5 site photos 'from today', no comment.
+- 01/12/2026 Rodez AC555307DECF84: Baran (Teams 14:23): Dynamic 1,840 EUR too expensive, wait for the Circet quote. SCA note added. Nothing sent to Dynamic/SPIE.
+- 01/12/2026 Begles: Klepierre (Paul Gallas) had the rainwater network hydro-cleaned to avoid recurrence; Baran thanked him. Ticket already closed 26/11.
+- 01/12/2026: SCA notes added on Falaise AC5553079D6F14, Saint-Parres AC555305811138, Laxou AC5553065C9A99 (pending queue emptied). Tournus has no ticket on the AM dashboard.
