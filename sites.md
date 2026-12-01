@@ -340,3 +340,5 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 01/12/2026 Tossiat AC555307FA76B3: Circet (Robin) forwarded the brush clearing RFQ to Alain and David (Circet AURA), quote + planning to follow. SCA note added.
 - 01/12/2026 Le Touquet AC555307F303CD: Circet (Robin) says Abdellah (zone NOE) will quote the sign relocation (RFQ of 26/11), but the PO is already with SPIE (PR #51922290). Asked Baran whether to tell Circet to stand down.
 - 01/12/2026 Poitiers Sud (no SCA ticket): Circet quote 880 EUR HT (1,056 TTC) for removal/disposal of the 2 burnt bins + install of the new ones + travel from Plaisance-du-Touch; intervention S50 or S51 depending on bin delivery. PR decision with Baran.
+- 01/12/2026 Le Touquet AC555307F303CD: Circet (Robin, Abdellah) told the quote is no longer needed (job given to another vendor, SPIE PR #51922290).
+- 01/12/2026 Poitiers Sud: Circet quote 880 EUR HT approved, PR #51991953 raised by Baran. Robin informed; intervention S50/S51 depending on bin delivery.
