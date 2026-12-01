@@ -318,3 +318,5 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 
 - 01/12/2026 Tournus: Franck Petit (Bouygues ES) asked build date of site/curbs -> answered: built 2022, open 21/06/2022 (IP SPIE per TRT). Robin (Circet) passed RFQ to AURA zone (30/11).
 - 01/12/2026 Falaise: Arnaud Bureau (Circet) on site 01/12, will revert after visit.
+- 01/12/2026 Rodez: Baran told SPIE (Benoit Colle) that below 1000 EUR is OK for the urgent cleaning; waiting for SPIE revised quote.
+- 01/12/2026 Aix-en-Provence Beaumanoir (acoustic dispute, Mme Carole Pernice, bat. 6 entree 1 Parc Beaumanoir II, lawyer Me Jerome Paschal): JLL (Doryan Mazoin) consulted Orfea Acoustique (Gabriel Autissier), quote promised by 02/12 evening. Reply drafted (Baran mailbox, not sent): ~200 sessions/day (36k over 6 months, 12 posts), 24/7, public, transformer + posts (sound trap on transformer Feb 2026), measurement via the lawyer. Busiest weekday still unknown.

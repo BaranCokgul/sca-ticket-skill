@@ -131,3 +131,5 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Laxou / St-Parres | 'détail durée + impact (bornes / site proprio) par phase; Laxou enlever livraison et mât; envoie' | reply recreated with 8 attachments (file_ids reused, no re-upload) and sent | reattaching existing Nova file_ids to a new draft works.
 
 - 01/12/2026 | all | 'checke si y a du nouveau aujourd'hui sur SCA/Mail/Teams' | startup check: timer restarted, Tournus build date answered to Bouygues, notes queued, Teams summary | pattern: morning check
+- 01/12/2026 | Rodez | 'au dessous de 1000 c'est chaud a Spie' (Baran told SPIE himself) | recorded, note queued | pattern: target budget given by Baran
+- 01/12/2026 | Aix Beaumanoir | 'aide-moi a drafter une reponse sur ce que tu sais' (Orfea questions via JLL) | reply_all draft in Baran mailbox, not sent | pattern: non-SCA draft for review
