@@ -129,3 +129,5 @@ Format: `dd/mm/yyyy | Site | Request (his words, short) | Action taken | Pattern
 - Ussac | 'select equipment Site, assign last technician from Service History, add LL photos, Teams msg to technician' | procedure added to SKILL 2b; Teams sent to Thomas Simon | -
 - Laxou / St-Parres | 'refais draft réponse Abdellah, demande DICT (faites ou reprises d'Eric), redonne tous les docs' | reply_all draft (cc Darko, Robin, Maxime) with phasing ack + Frey conditions + cable per plan + DICT both sites + connection date + Laxou address/masts; 8 docs attached (plan reseaux, BPU x2, prevention plan, model, 3 luminaire images) + Laxou SharePoint link; waiting Baran OK | -
 - Laxou / St-Parres | 'détail durée + impact (bornes / site proprio) par phase; Laxou enlever livraison et mât; envoie' | reply recreated with 8 attachments (file_ids reused, no re-upload) and sent | reattaching existing Nova file_ids to a new draft works.
+
+- 01/12/2026 | all | 'checke si y a du nouveau aujourd'hui sur SCA/Mail/Teams' | startup check: timer restarted, Tournus build date answered to Bouygues, notes queued, Teams summary | pattern: morning check
