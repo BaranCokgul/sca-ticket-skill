@@ -343,3 +343,7 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 01/12/2026 Le Touquet AC555307F303CD: Circet (Robin, Abdellah) told the quote is no longer needed (job given to another vendor, SPIE PR #51922290).
 - 01/12/2026 Poitiers Sud: Circet quote 880 EUR HT approved, PR #51991953 raised by Baran. Robin informed; intervention S50/S51 depending on bin delivery.
 - 01/12/2026 17:46 Deauville AC555307CFED28: Robin (Circet) forwarded the brush clearing RFQ to Arnaud Bureau (Normandy area), quote to follow. SCA note added.
+- 01/12/2026 19:10 Megeve AC555307ACAC47 + ACAC4E: Robin (Circet) passed the RFQ to Alain Quiles + David Simonin (AURA), quote to follow. SCA notes.
+- 01/12/2026 19:10 Pontarlier AC555307C6E2E7: Robin: NOE area, Abdellah Alami will quote. SCA note.
+- 01/12/2026 19:10 Saint-Chamond AC555307FF8B53: Robin passed the 26/11 RFQ to Alain + David; reply-all sent: job given to another vendor (SPIE PR #51922116), no quote needed. SCA note.
+- 01/12/2026 Rodez: Adema (17:31) chasing the liquidator by phone, no answer yet (no note, trivial).
