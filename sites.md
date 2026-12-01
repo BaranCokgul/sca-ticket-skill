@@ -347,3 +347,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 01/12/2026 19:10 Pontarlier AC555307C6E2E7: Robin: NOE area, Abdellah Alami will quote. SCA note.
 - 01/12/2026 19:10 Saint-Chamond AC555307FF8B53: Robin passed the 26/11 RFQ to Alain + David; reply-all sent: job given to another vendor (SPIE PR #51922116), no quote needed. SCA note.
 - 01/12/2026 Rodez: Adema (17:31) chasing the liquidator by phone, no answer yet (no note, trivial).
+- 01/12/2026 19:20 Saint-Chamond: follow-up sent to Circet (Robin, cc Alain, David): a PO was already issued to another vendor for this job.
