@@ -44,3 +44,4 @@ Format: `date | site | AC | issue | closing note (EN) | why / who decided`
 - 27/11 | Brest | AC555306D62CCE | Lighting out | Caused by a breaker in the TGBT, lighting working again; Circet told quote not needed | Baran (Teams SCA bot channel)
 - 30/11 | Clermont-Ferrand | AC5553081969D2 | Pre-departure "Landscaping" = seasonal dead leaves on bays/beds, no damage | "Seasonal dead leaves on the bays and planting beds, no damage. Cleanliness is LL scope, techs clear leaves near the equipment during visits. Closing." | Baran
 - 30/11 | Montmarault | AC55530774F24F | Bent sign | Sign post removed (likely LL), no more risk; Circet travel invoiced on PR #51843739 | Baran
+- 01/12 | Carcassonne | AC555307F23385 | Marker graffiti on transformer kiosk doors | Dynamic (Arthur Silva) removed graffiti and repainted doors RAL 3002 on 01/12, report by email; PR #51837522 | Baran
