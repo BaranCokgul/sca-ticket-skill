@@ -13,6 +13,15 @@ Ticket: `https://serviceapp.tesla.com/service/service-home/activity-detail/<AC..
 
 JS snippets referenced below are in [reference.md](reference.md).
 
+## Demo mode (Baran, 02/12/2026, recorded presentation)
+
+Triggered when Baran writes `review demo` (or `demo`). Everything in **English**. Nothing real leaves the PC:
+1. **Analyse the overnight emails as if seen for the first time** (main mailbox + superchargerhost, from the previous evening ~18:30 to now; the 02/12 set: Frey Saint-Parres deadline 11/12, Circet quotes Tossiat 9,748 EUR / Megève 1,700 EUR / Tournus 4,560 EUR, Poitiers Sud PO 5101663224). Present a table in the chat: site, AC, what came in, proposed action. No ticket is closed.
+2. **Ask Baran what to do on the Teams SCA bot channel** (`SendMessageAsNova`, prefix `**[SCA demo] [SCA Review]**`, numbered questions with site + AC + proposed action). Then stop and wait for his answer (Teams thread or Cursor chat).
+3. **After his answer**: send one demo email per vendor topic, **to bcokgul@tesla.com only**, subject `SCA demo | Tesla | <Site>, France | <Topic>`, written as the real vendor email (signature included). Optionally show the SCA note: type it in the ticket textarea with `[SCA demo]` prefix, wait ~8 s, clear it, **never click Save** (SCA notes cannot be deleted, only edited).
+4. **Full feedback in English**: in the chat, and as a reply in the Teams thread (what was sent, to whom, next steps).
+- Never email real vendors or landlords, never save SCA notes, never close tickets in demo mode. Do not log demo actions in `sites.md` / `requests.md`.
+
 ## 00. Startup: first thing in EVERY session (Baran, 27/11/2026)
 
 "Premier truc quand tu te connectes, tu checkes tous les mails/Teams reçus (aussi sur le chat)." Do this before answering anything else, even if the first message is about something else:
