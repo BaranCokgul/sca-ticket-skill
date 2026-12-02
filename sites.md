@@ -377,3 +377,5 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 02/12/2026 15:50 Montelimar AC555307AEB463: Circet (Alain) intervention 29/12. SCA note.
 - 02/12/2026 Le Cannet-des-Maures: Circet (Robin) passed to Stephane + Bruno (zone); SPIE Benoit too far, Michel to answer. Dardilly: BK daily photos (no comment).
 - 02/12/2026 15:35 Chasse-sur-Rhone AC5553079446C0: Circet (Alain) intervention 21/12. SCA note.
+- 02/12/2026 Saint-Parres: LL confirmation SENT to Frey (Perard, cc Varoqui, Baran) incl. connection-after-11/12 sentence (Baran OK).
+- 02/12/2026 Tournus (no SCA ticket, erosion handled off-SCA): PR #52036240 raised for Circet quote 4,560 EUR HT (internal only, not shared with Circet).
