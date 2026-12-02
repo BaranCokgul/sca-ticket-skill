@@ -354,3 +354,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 02/12/2026 Tournus (no ticket): Circet quote 4,560 EUR HT (curbs + guardrail + trench compaction). SPIE / Bouygues pending.
 - 02/12/2026 Poitiers Sud: PR #51991953 (880 EUR HT) released as PO 5101663224 (auto-sent to Circet).
 - 02/12/2026 Saint-Chamond: Circet sent a quote anyway (06:14); Robin told Alain it is no longer needed (SPIE PO). No action.
+- 02/12/2026 10:40 Saint-Parres: Frey reply SENT (Baran OK). Tossiat: Circet told too expensive, revised one-off offer asked. Tournus: technical description + date asked to Alain Quiles. Megeve: quote OK in principle, start before 15/12 or postpone to March; date asked. SCA notes.
