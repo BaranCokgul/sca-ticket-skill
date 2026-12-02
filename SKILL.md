@@ -151,6 +151,27 @@ Use when a LL / vendor / technician reports an issue that has no SCA ticket yet.
 7. **Teams to the technician** (from Baran's account, `SendChatMessage`, existing 1:1 chat via `SearchUsers` > chat id, `hide_signature: true`): "Salut <prénom>, pour info j'ai créé un ticket (<activity-detail link>) pour ta prochaine SV sur <site>, tu pourrais checker <point> ?"
 - Ussac example: Activity 135922223 / AC5553081A022F, assigned Thomas Simon (thsimon, chat 19:064f7f49-..._43702aa2-bc8d-4e77-9bd7-6ce551de3377@unq.gbl.spaces), message sent 30/11.
 
+### Variant: ticket handled by Baran himself (Le Cannet-des-Maures, AC5553081D7789, 02/12/2026)
+
+Use when Baran says "crée un ticket, mets-le à mon nom" (vendor works, no technician visit).
+1. **Before creating**: read the source email thread in full (claim, photos, decisions already taken by DM / Development) and check **Outstanding Work** on the site: an auto ticket may already exist (e.g. `WC offline`, Pending Tier 2). Reference it in the note instead of duplicating.
+2. **Pick the right customer**: "Search Customers" + Enter lists one entry per asset. A Wall Connector / destination site is a separate customer (`... - CommercialCharging`, id = Warp Installbase site id, e.g. 3002368) from the Supercharger (`... - Supercharger V3.5 - STST-SM-...`). Open the one that carries the damaged equipment.
+3. **Template**: Wall Connector sites only offer WC fault templates (3 Red Flashes, No Lights...), no `Site Host Escalation`, and the Model cannot be changed. Use **New Activity** without template.
+4. Form:
+   - **Equipment**: the damaged item (e.g. `Gen 3 Tesla Wall Connector : 1529455-02-F PGT...`) or `Site : ...` for site-level issues. Tick the checkbox, then the modal **Save** (by ref, the mouse click needs a fresh screenshot).
+   - **Owner Narrative** (English): what happened, who reported it, damage seen on the photos, what is needed.
+   - **Preparation**: `Pending Charging Network Asset Management` (so it lands on Baran's AM dashboard). Open the dropdown by mouse, the ref is hidden (opacity 0).
+   - **Severity**: `Medium` when there is a safety point (exposed cables), else `Low`.
+   - **Symptom**: type a keyword (`Damage`) and pick by mouse, e.g. `Concern (Damage) — SC13069462`.
+   - **Fault Mode**: optional, leave empty if only "Customer did not provide enough information" is offered.
+   - **Correction Code**: **mandatory** ("Correction Code is required"). The list is fixed by the symptom and the search box does not filter. On WC sites only `SCS-37-1002 — Site - Diagnosis - Fault Is No Longer Present [Other]` fits (same default as most AM tickets); tick it by ref.
+   - **Internal Work Notes**: source (who, date), related ACs, vendors consulted.
+5. **Create Activity**, wait ~8 s, read the new AC with JS (`document.body.innerText.match(/AC[0-9A-F]{12}/g)`, the panel shows `Activity Number:<AC>`).
+6. **Owner**: chevron next to "Preparation Owner" > **Assign to me** (Baran ticked) > **Save Activity** via JS > check the text after "Preparation Owner" reads `Baran Cokgul`.
+7. **Photos**: the browser MCP cannot upload files (CDP file input denied). Save them in `Desktop\SCA\<Site>\` (from email attachments: `DownloadAttachment` one attachment at a time, all at once is truncated at 8 MB) and tell Baran they are not attached in SCA.
+8. **Site < 1 year**: find the IP in `TRT SuC France.xlsx` (columns IP / Contact IP) and send the RFQ to the IP too (Le Cannet: OMEXOM, Fares Zouein fares.zouein@citeos.com + Maxime Beudet maxime.beudet@omexom.com, same VINCI group so one email).
+9. Then: RFQs (one email per company, photos resized to ~1600 px, never the driver's plate / ID documents), LL email drafted in superchargerhost for Baran, `addNoteSafe` with what was sent.
+
 ## 3. Add an internal work note
 
 On the ticket page, fill the textarea with placeholder "Add additional internal work notes." and click **Save Activity** (the small icon button next to the field is a filter, not submit). Verify that the note appears under "Internal Work Notes". Notes are written in English, **without a date prefix** (SCA already shows the date under each note; Baran, 27/11/2026).
