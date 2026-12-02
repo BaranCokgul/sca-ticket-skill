@@ -376,3 +376,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 02/12/2026 15:50 Megeve AC555307ACAC47 + ACAC4E: Circet works 16/12, stalls 2A-2D 08:30-12:00 then 1A-1D 12:30-17:00; Baran asked Pierre to place the outage. SCA notes.
 - 02/12/2026 15:50 Montelimar AC555307AEB463: Circet (Alain) intervention 29/12. SCA note.
 - 02/12/2026 Le Cannet-des-Maures: Circet (Robin) passed to Stephane + Bruno (zone); SPIE Benoit too far, Michel to answer. Dardilly: BK daily photos (no comment).
+- 02/12/2026 15:35 Chasse-sur-Rhone AC5553079446C0: Circet (Alain) intervention 21/12. SCA note.
