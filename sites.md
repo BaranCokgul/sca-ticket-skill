@@ -360,3 +360,4 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 ## Fabro, Italy
 - AC5553079FAFE9 (site not accessible, pinpad, created 15/09/2026, High, owners Andrea Van der Aalst + Baran). Baran note 02/11: escalation with LL on responsibility, electrician being onboarded for the pinpad. 30/11 Erin Hardick added another report link. 02/12: on Baran's dashboard (27 tickets); proposed to make Andrea sole owner (Southern Europe).
 - 02/12/2026 Tournus: reply draft to Alain (long-term water fix, cheaper option + unit prices, no Saturday, before 17/12 else mid-January) waiting Baran OK.
+- 02/12/2026 Tournus: simplified reply SENT to Alain Quiles (cc Sivignon, Fourton): long-term fix?, cheaper option with unit prices, no Saturday, before 17/12 else mid-January. Waiting Circet + SPIE/Bouygues quotes.
