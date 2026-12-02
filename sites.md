@@ -292,6 +292,7 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - Tickets: AC55530801A04A charging stalls blocked (ICEing, multiple reports, kept open by Baran). 52 RAI in 6 months, 54% stalls blocked.
 - 06/2026: 16 bays repainted green (CKS, Mark Mengels).
 - 27/11/2026: Baran: gentle LL mail with photo asking them to handle it. Draft in superchargerhost (to Tiffany, cc Mathieu + Baran, photo 14/11), text posted in the SCA bot channel; Baran OK, sent 27/11. SCA note added.
+- 02/12/2026: Tiffany Knight replied: reception + restaurant team will remind guests the bays are for charging vehicles (evenings/weekends), considering a sign at bay height, asks for a sign model used on other sites. Baran thanked her (12:07). On Baran's request, AC55530801A04A closed (LL takes over enforcement, reopen if new reports).
 
 ## Carcassonne, France
 - Tickets: AC555307F23385 marker graffiti on transformer kiosk doors (resolved 01/12, closed by Baran)
