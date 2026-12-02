@@ -355,3 +355,6 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 02/12/2026 Poitiers Sud: PR #51991953 (880 EUR HT) released as PO 5101663224 (auto-sent to Circet).
 - 02/12/2026 Saint-Chamond: Circet sent a quote anyway (06:14); Robin told Alain it is no longer needed (SPIE PO). No action.
 - 02/12/2026 10:40 Saint-Parres: Frey reply SENT (Baran OK). Tossiat: Circet told too expensive, revised one-off offer asked. Tournus: technical description + date asked to Alain Quiles. Megeve: quote OK in principle, start before 15/12 or postpone to March; date asked. SCA notes.
+
+## Fabro, Italy
+- AC5553079FAFE9 (site not accessible, pinpad, created 15/09/2026, High, owners Andrea Van der Aalst + Baran). Baran note 02/11: escalation with LL on responsibility, electrician being onboarded for the pinpad. 30/11 Erin Hardick added another report link. 02/12: on Baran's dashboard (27 tickets); proposed to make Andrea sole owner (Southern Europe).
