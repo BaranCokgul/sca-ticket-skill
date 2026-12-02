@@ -380,3 +380,6 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 02/12/2026 Saint-Parres: LL confirmation SENT to Frey (Perard, cc Varoqui, Baran) incl. connection-after-11/12 sentence (Baran OK).
 - 02/12/2026 Tournus (no SCA ticket, erosion handled off-SCA): PR #52036240 raised for Circet quote 4,560 EUR HT (internal only, not shared with Circet).
 - 02/12/2026 15:48 Saint-Parres: Frey (Perard) acknowledged the 07-11/12 planning ('C'est note'). Works go ahead 07/12.
+- 02/12/2026 16:25 Le Cannet-des-Maures AC5553081D7789: Circet (Stephane Caserta) on site 03/12 09:30 to make safe, then full repair quote; Baran OK. SCA note.
+- 02/12/2026 Reeload (Anke Lyssens, finance): asks POs for Ghent 15/07 WB 2026-00215 (392 EUR) and Couvin 07/07 WB 2026-00214 (442 EUR). No matching row in OneNote PR list. Waiting Baran.
+- 02/12/2026 Saint-Pierre-d'Irube: Ingka LL complained about unannounced maintenance (Citeos likely, Bruno Dupouy asked Radu Dan to confirm). Baran handling.
