@@ -348,3 +348,9 @@ Pre-departure inspections, mostly minor: Ussac, Megève x2, Dardilly x2, Pontarl
 - 01/12/2026 19:10 Saint-Chamond AC555307FF8B53: Robin passed the 26/11 RFQ to Alain + David; reply-all sent: job given to another vendor (SPIE PR #51922116), no quote needed. SCA note.
 - 01/12/2026 Rodez: Adema (17:31) chasing the liquidator by phone, no answer yet (no note, trivial).
 - 01/12/2026 19:20 Saint-Chamond: follow-up sent to Circet (Robin, cc Alain, David): a PO was already issued to another vendor for this job.
+- 02/12/2026 Saint-Parres AC555305811138: LL Frey (Perard, 08:29) OK only if works fully finished by Fri 11/12 (asphalt/markings/curbs), no weekend; else January 2027. Sent to Circet (Abdellah, reply-all 'Laxou/ St Parres : Info'): confirm today 07-11/12 holds or reschedule January. LL reply drafted in superchargerhost (pending Baran OK). SCA note.
+- 02/12/2026 Tossiat AC555307FA76B3: Circet quote (Alain Quiles) 5,560 EUR HT brush clearing + 3x1,396 EUR HT maintenance 2027 = 9,748 EUR HT. SPIE pending. SCA note.
+- 02/12/2026 Megeve AC555307ACAC47 + ACAC4E: Circet quote 1,700 EUR HT (marking + hole post 2A). SPIE pending. SCA notes.
+- 02/12/2026 Tournus (no ticket): Circet quote 4,560 EUR HT (curbs + guardrail + trench compaction). SPIE / Bouygues pending.
+- 02/12/2026 Poitiers Sud: PR #51991953 (880 EUR HT) released as PO 5101663224 (auto-sent to Circet).
+- 02/12/2026 Saint-Chamond: Circet sent a quote anyway (06:14); Robin told Alain it is no longer needed (SPIE PO). No action.
